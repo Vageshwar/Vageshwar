@@ -20,7 +20,7 @@
 - 🛠️ 5+ years shipping production software — report frameworks, design systems, e-auction platforms, 3D visualisation with Three.js
 - 🤖 These days: AI agents, MCP and Claude-powered automation pipelines
 - 🏆 AVAX hackathon winner (Web3 Community Bounty, encrypted ERC20) · 🎓 9.53 CGPA in CSE
-- 🎥 I also run two YouTube channels and publish Flutter apps on the Play Store
+- 🎥 I publish Flutter apps on the Play Store and run a couple of hobby YouTube channels ([BLANK GUY](https://www.youtube.com/@blank_guy28), [Bhakti Verse Hindi](https://www.youtube.com/@BhaktiVerse-b4h))
 
 ### Tech stack
 
@@ -49,11 +49,6 @@
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ More at [blog.vageshwar.dev](https://blog.vageshwar.dev/)
-
-### Creator work
-
-- 📺 [**BLANK GUY**](https://www.youtube.com/@blank_guy28) — stick-man explainer videos in Hindi
-- 🙏 [**Bhakti Verse Hindi**](https://www.youtube.com/@BhaktiVerse-b4h) — Hindi devotional channel, 800+ subscribers
 
 ---
 
